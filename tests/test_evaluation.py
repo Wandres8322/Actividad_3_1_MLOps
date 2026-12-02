@@ -224,4 +224,3 @@ def test_save_evaluation_creates_artifacts(
         report = json.load(file)
 
     assert "setosa" in report
-python -m pytest tests/test_evaluation.py -v
