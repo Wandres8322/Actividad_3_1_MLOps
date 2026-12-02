@@ -1,0 +1,63 @@
+{
+    "contract_name": "Iris_Data_Contract",
+    "contract_version": "1.1.0",
+    "dataset": "Iris",
+    "execution_timestamp": "2026-12-02T03:01:52.759024+00:00",
+    "total_records": 150,
+    "total_features": 4,
+    "total_columns": 5,
+    "missing_values": {
+        "sepal length (cm)": 0,
+        "sepal width (cm)": 0,
+        "petal length (cm)": 0,
+        "petal width (cm)": 0,
+        "target": 0
+    },
+    "duplicate_records": 1,
+    "feature_ranges": {
+        "sepal length (cm)": {
+            "minimum": 4.3,
+            "maximum": 7.9,
+            "allowed_minimum": 0,
+            "allowed_maximum": 10
+        },
+        "sepal width (cm)": {
+            "minimum": 2.0,
+            "maximum": 4.4,
+            "allowed_minimum": 0,
+            "allowed_maximum": 10
+        },
+        "petal length (cm)": {
+            "minimum": 1.0,
+            "maximum": 6.9,
+            "allowed_minimum": 0,
+            "allowed_maximum": 10
+        },
+        "petal width (cm)": {
+            "minimum": 0.1,
+            "maximum": 2.5,
+            "allowed_minimum": 0,
+            "allowed_maximum": 10
+        }
+    },
+    "class_distribution": {
+        "0": 50,
+        "1": 50,
+        "2": 50
+    },
+    "validation_results": {
+        "missing_values": "PASSED",
+        "duplicates": "PASSED",
+        "feature_ranges": "PASSED",
+        "positive_measurements": "PASSED",
+        "target_values": "PASSED",
+        "record_count": "PASSED"
+    },
+    "quality_validation": "PASSED",
+    "persistence": {
+        "raw_dataset": "data/raw/iris.csv",
+        "processed_dataset": "data/processed/iris_validated.csv",
+        "processed_records": 150,
+        "duplicate_removal_enabled": false
+    }
+}

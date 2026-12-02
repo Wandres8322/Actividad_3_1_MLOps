@@ -1,0 +1,18 @@
+
+# API e inferencia
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.4
+
+# Ciencia de datos y Machine Learning
+numpy==2.2.5
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Experimentación y gestión de modelos
+mlflow==2.22.0
+
+# Pruebas automatizadas
+pytest==8.3.5
+httpx==0.28.1

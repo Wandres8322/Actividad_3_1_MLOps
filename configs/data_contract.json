@@ -1,0 +1,70 @@
+
+{
+    "contract_name": "Iris_Data_Contract",
+    "contract_version": "1.1.0",
+    "dataset": "Iris",
+    "description": "Contrato de gobernanza y validación de datos para el ecosistema MLOps de la Actividad 3.1",
+
+    "expected_records": 150,
+    "expected_columns": 5,
+
+    "target_column": "target",
+
+    "features": {
+        "sepal length (cm)": {
+            "type": "float",
+            "minimum": 0,
+            "maximum": 10,
+            "nullable": false
+        },
+        "sepal width (cm)": {
+            "type": "float",
+            "minimum": 0,
+            "maximum": 10,
+            "nullable": false
+        },
+        "petal length (cm)": {
+            "type": "float",
+            "minimum": 0,
+            "maximum": 10,
+            "nullable": false
+        },
+        "petal width (cm)": {
+            "type": "float",
+            "minimum": 0,
+            "maximum": 10,
+            "nullable": false
+        }
+    },
+
+    "target": {
+        "type": "integer",
+        "allowed_values": [0, 1, 2],
+        "nullable": false
+    },
+
+    "quality_rules": {
+        "allow_duplicates": true,
+        "allow_missing_values": false,
+        "require_positive_measurements": true,
+        "validate_numeric_types": true,
+        "validate_feature_ranges": true,
+        "validate_target_values": true,
+        "validate_record_count": true,
+        "validate_column_order": true
+    },
+
+    "preprocessing": {
+        "handle_missing_values": false,
+        "remove_duplicates": false,
+        "scaling": false,
+        "preserve_original_data": true
+    },
+
+    "output": {
+        "raw_dataset": "data/raw/iris.csv",
+        "processed_dataset": "data/processed/iris_validated.csv",
+        "quality_report": "artifacts/data_quality_report.json"
+    }
+}
+

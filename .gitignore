@@ -1,0 +1,31 @@
+# Entorno virtual
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MLflow
+mlruns/
+
+# Logs
+logs/
+*.log
+
+# Datos generados
+data/raw/
+data/processed/
+
+# Modelos entrenados
+models/*.joblib
+models/*.pkl
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
